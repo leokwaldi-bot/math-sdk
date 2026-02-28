@@ -1,0 +1,83 @@
+>> Writing logs to C:\Users\seti4\Documents\Stake Engine\math-sdk\python_install_20251123163540_93716.log
+>> Python installation manager 25.0
+Copyright (c) Python Software Foundation. All Rights Reserved.
+
+BEGIN install_command.execute: []
+>  ********************************************************************************
+Reading installs from C:\Users\seti4\Documents\Stake Engine\math-sdk\Python
+Found 0 installs
+Calculating default install
+Filtering installs by tag = 3
+tag '3' matched 0 installs
+default_platform '-64' matched 0 installs
+Reusing unfiltered list
+Searching https://www.python.org/ftp/python/index-windows.json
+>> Searching for Python matching 3
+Selecting package with tag=3 and platform=-64
+Fetching: https://www.python.org/ftp/python/index-windows.json
+winhttp_urlopen: https://www.python.org/ftp/python/index-windows.json
+Finding ['3-64'] to install
+>  Installing Python 3.14.0.
+>> Tag: PythonCore\3.14-64
+Starting download package https://www.python.org/ftp/python/3.14.0/python-3.14.0-amd64.zip to C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\_cache\pythoncore-3.14-64-3.14.0.zip
+Starting hash validation of C:\Program Files\WindowsApps\PythonSoftwareFoundation.PythonManager_25.0.240.0_x64__3847v3x7pw1km\bundled\pythoncore-3.14-64-3.14.0.zip
+Calculating hashes: sha256
+sha256 digest: 80387540694fe8e598afd5c6a18975081b0ccc6b57f752ed22216498f4205ce0 (matched)
+>> Using bundled file at C:\Program Files\WindowsApps\PythonSoftwareFoundation.PythonManager_25.0.240.0_x64__3847v3x7pw1km\bundled\pythoncore-3.14-64-3.14.0.zip
+Starting hash validation of C:\Program Files\WindowsApps\PythonSoftwareFoundation.PythonManager_25.0.240.0_x64__3847v3x7pw1km\bundled\pythoncore-3.14-64-3.14.0.zip
+Calculating hashes: sha256
+sha256 digest: 80387540694fe8e598afd5c6a18975081b0ccc6b57f752ed22216498f4205ce0 (matched)
+>> Extracting C:\Program Files\WindowsApps\PythonSoftwareFoundation.PythonManager_25.0.240.0_x64__3847v3x7pw1km\bundled\pythoncore-3.14-64-3.14.0.zip to C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\pythoncore-3.14-64
+Starting extract of C:\Program Files\WindowsApps\PythonSoftwareFoundation.PythonManager_25.0.240.0_x64__3847v3x7pw1km\bundled\pythoncore-3.14-64-3.14.0.zip to C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\pythoncore-3.14-64
+Updating from __install__.json in C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\pythoncore-3.14-64
+Write __install__.json to C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\pythoncore-3.14-64
+>> Install complete
+Updating global shortcuts
+Reading installs from C:\Users\seti4\Documents\Stake Engine\math-sdk\Python
+Found 1 install
+Calculating default install
+Filtering installs by tag = 3
+tag '3' matched 1 install
+- 1 core install(s) by prefix
+default_platform '-64' matched 1 install
+Default install will be pythoncore-3.14-64
+Checking for launcher for platform -64
+Create python3.14.exe linking to C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\pythoncore-3.14-64\python.exe using C:\Program Files\WindowsApps\PythonSoftwareFoundation.PythonManager_25.0.240.0_x64__3847v3x7pw1km\templates\launcher-64.exe
+Checking for launcher for platform -64
+Create python3.14-64.exe linking to C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\pythoncore-3.14-64\python.exe using C:\Program Files\WindowsApps\PythonSoftwareFoundation.PythonManager_25.0.240.0_x64__3847v3x7pw1km\templates\launcher-64.exe
+Checking for launcher for platform -64
+Create python3.exe linking to C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\pythoncore-3.14-64\python.exe using C:\Program Files\WindowsApps\PythonSoftwareFoundation.PythonManager_25.0.240.0_x64__3847v3x7pw1km\templates\launcher-64.exe
+Checking for launcher for platform -64
+Create python3-64.exe linking to C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\pythoncore-3.14-64\python.exe using C:\Program Files\WindowsApps\PythonSoftwareFoundation.PythonManager_25.0.240.0_x64__3847v3x7pw1km\templates\launcher-64.exe
+Checking for launcher for platform -64
+Create pythonw3.14.exe linking to C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\pythoncore-3.14-64\pythonw.exe using C:\Program Files\WindowsApps\PythonSoftwareFoundation.PythonManager_25.0.240.0_x64__3847v3x7pw1km\templates\launcherw-64.exe
+Checking for launcher for platform -64
+Create pythonw3.14-64.exe linking to C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\pythoncore-3.14-64\pythonw.exe using C:\Program Files\WindowsApps\PythonSoftwareFoundation.PythonManager_25.0.240.0_x64__3847v3x7pw1km\templates\launcherw-64.exe
+Checking for launcher for platform -64
+Create pythonw3.exe linking to C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\pythoncore-3.14-64\pythonw.exe using C:\Program Files\WindowsApps\PythonSoftwareFoundation.PythonManager_25.0.240.0_x64__3847v3x7pw1km\templates\launcherw-64.exe
+Checking for launcher for platform -64
+Create pythonw3-64.exe linking to C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\pythoncore-3.14-64\pythonw.exe using C:\Program Files\WindowsApps\PythonSoftwareFoundation.PythonManager_25.0.240.0_x64__3847v3x7pw1km\templates\launcherw-64.exe
+Checking for launcher for platform -64
+Create python.exe linking to C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\pythoncore-3.14-64\python.exe using C:\Program Files\WindowsApps\PythonSoftwareFoundation.PythonManager_25.0.240.0_x64__3847v3x7pw1km\templates\launcher-64.exe
+Checking for launcher for platform -64
+Create pythonw.exe linking to C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\pythoncore-3.14-64\pythonw.exe using C:\Program Files\WindowsApps\PythonSoftwareFoundation.PythonManager_25.0.240.0_x64__3847v3x7pw1km\templates\launcherw-64.exe
+Creating/updating HKEY_CURRENT_USER\Software\Python\PythonCore\3.14
+Creating shortcut C:\Users\seti4\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python\Python 3.14\Python 3.14.lnk to C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\pythoncore-3.14-64\python.exe
+Creating shortcut C:\Users\seti4\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python\Python 3.14\Python 3.14 Online Documentation.lnk to https://docs.python.org/3.14/
+Creating shortcut C:\Users\seti4\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python\Python 3.14\IDLE (Python 3.14).lnk to C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\pythoncore-3.14-64\pythonw.exe
+Creating shortcut C:\Users\seti4\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python\Python 3.14\PyDoc (Python 3.14).lnk to C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\pythoncore-3.14-64\python.exe
+Creating shortcut C:\Users\seti4\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python\Python 3.14\Python 3.14 Manuals.lnk to C:\Users\seti4\Documents\Stake Engine\math-sdk\Python\pythoncore-3.14-64\Doc\html\index.html
+Creating ARP entry for pymanager-pythoncore-3.14-64
+Searching ~\AppData\Local\Microsoft\WindowsApps for pymanager.exe
+Cleaning up registry entries
+Skipping HKEY_CURRENT_USER\Software\Python\PythonCore\3.14
+Cleaning up Start menu shortcuts
+Except: C:\Users\seti4\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python\Python 3.14\Python 3.14 Online Documentation
+Except: C:\Users\seti4\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python\Python 3.14
+Except: C:\Users\seti4\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python\Python 3.14\PyDoc (Python 3.14)
+Except: C:\Users\seti4\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python\Python 3.14\Python 3.14 Manuals
+Except: C:\Users\seti4\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python\Python 3.14\Python 3.14
+Except: C:\Users\seti4\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python\Python 3.14\IDLE (Python 3.14)
+>  To see all available commands, run 'py help'
+>  ********************************************************************************
+END install_command.execute
